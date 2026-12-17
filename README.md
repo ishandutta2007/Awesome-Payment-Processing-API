@@ -73,9 +73,9 @@ Sorted by **company size (revenue/valuation, descending)** 📊
 
 ## Open-Source GitHub Projects 🛠️
 
-Sorted by **GitHub stars (descending)** ⭐ | Badges link to stargazers pages
+Sorted by **GitHub_Stars (descending)** ⭐ | Badges link to stargazers pages
 
-| Project | Stars | Language | Description |
+| Project | GitHub_Stars | Language | Description |
 |---------|-------|----------|-------------|
 | **[Hyperswitch](https://github.com/juspay/hyperswitch)** | [![GitHub Repo stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social)](https://github.com/juspay/hyperswitch/stargazers) | Rust | Open-source, composable payments platform • PCI compliant • SaaS & Self-host • Connects to multiple payment/payout/fraud/vault/tokenization providers • Intelligent routing & revenue recovery • Cost observability & reconciliation |
 | **[Lago](https://github.com/getlago/lago)** | [![GitHub Repo stars](https://img.shields.io/github/stars/getlago/lago?style=social)](https://github.com/getlago/lago/stargazers) | Go | Billing & monetization for AI/software companies • Real-time metering, pricing, billing, invoicing • Lago Cloud for human & AI agent customers |
